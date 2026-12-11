@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
+<link rel="manifest" href="manifest.json"/>
+<meta name="theme-color" content="#0c0e12"/>
+<link rel="icon" href="icon-192.png"/>
+<title>4TTUDE</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="header">
+  <div><div class="logo"><span>4</span>TTUDE</div><div class="date-chip" id="dateChip"></div></div>
+  <div class="header-right">
+    <div class="streak-chip inactive" id="streakChip">🔥 0 week streak</div>
+    <button class="icon-btn" aria-label="Settings and backup" data-act="settings">⚙</button>
+  </div>
+</div>
+
+<div class="xp-bar-wrap">
+  <div class="xp-row"><div class="xp-level" id="xpLevelLabel"></div><div class="xp-text" id="xpText"></div></div>
+  <div class="xp-track"><div class="xp-fill" id="xpFill" style="width:0%"></div></div>
+</div>
+
+<div id="banner"></div>
+
+<div class="content">
+  <div class="page active" id="page-log"></div>
+  <div class="page" id="page-routines"></div>
+  <div class="page" id="page-history"></div>
+  <div class="page" id="page-progress"></div>
+  <div class="page" id="page-body"></div>
+  <div class="page" id="page-trophies"></div>
+</div>
+
+<nav class="tabs" id="tabs"></nav>
+
+<div class="modal-overlay" id="sheet"><div class="modal" id="sheetBody"></div></div>
+<div class="lightbox" id="lightbox" data-act="closeLightbox"></div>
+<div class="pr-toast" id="prToast"></div>
+<div class="ach-toast" id="achToast"></div>
+<div class="toast" id="toast"></div>
+
+<script src="logic.js"></script>
+<script src="db.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
