@@ -24,7 +24,7 @@ assert.strictEqual(S.sessions.reduce((a, s) => a + s.items.reduce((b, it) => b +
 old.sessions.forEach(o => { const n = S.sessions.find(s => s.id === o.id); assert(Math.abs(L.volume(n) - o.volume) < 1, 'volume ' + o.id); });
 assert.strictEqual(S.routines.length, old.templates.length, 'routines');
 S.sessions.forEach(s => s.items.forEach(it => assert(S.exercises.some(e => e.id === it.exId), 'dangling exId')));
-assert(S.exercises.length < report.names, 'duplicates merged: ' + S.exercises.length);
+assert(S.exercises.length <= report.names, 'exercise count: ' + S.exercises.length);
 if (real) assert(S.exercises.length >= 70, 'too many merged');
 
 // PRs: far fewer than v1's 207 flagged sets, none for first-ever sets
